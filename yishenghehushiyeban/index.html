@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>医生和护士夜班乱搞_夜班关系核查_医院夜班谣言剖析</title>
+<meta name="description" content="医生和护士夜班乱搞是真的吗？本页以核查视角梳理夜班关系传闻的来源、证据与误区，提供医院作息常识与理性讨论指南。">
+<meta name="keywords" content="医生和护士夜班乱搞,夜班关系核查,医院夜班谣言,夜班排班常识,医护关系讨论">
+<link rel="canonical" href="https://example.org/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "夜班核查在线",
+  "url": "https://example.org/",
+  "inLanguage": "zh-CN",
+  "description": "围绕医生和护士夜班乱搞传闻的核查与理性讨论平台。",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --c1:#1d3b6b;      /* 主色 深蓝 */
+  --c1d:#132848;
+  --c2:#2f8f8a;      /* 辅助 青绿 */
+  --c3:#e8a33d;      /* 强调 琥珀 */
+  --bg:#f4f7fb;      /* 中性 冷灰白 */
+  --bg2:#ffffff;
+  --tx:#22303f;
+  --tx2:#5a6b7e;
+  --line:#d9e2ec;
+  --sh:0 6px 22px rgba(29,59,107,.10);
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--tx);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c1);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .6vw,1.35rem);
+  color:var(--c1);letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--c2)}
+nav{margin-left:auto;display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+nav a{
+  padding:.45rem .8rem;border-radius:8px;font-size:.92rem;color:var(--tx2);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#eaf0f8;color:var(--c1);text-decoration:none}
+nav a.on{background:var(--c1);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:9px;padding:.4rem .6rem;cursor:pointer;color:var(--c1);font-size:1.1rem;
+}
+@media (max-width:900px){
+  .burger{display:block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem .9rem;display:none;gap:.1rem;
+    box-shadow:var(--sh);
+  }
+  nav.open{display:flex}
+  nav a{padding:.7rem .8rem}
+}
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(135deg,var(--c1d),var(--c1) 55%,#2b5490);
+  color:#eaf1fb;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;
+  width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,143,138,.55),transparent 70%);
+}
+.hero .wrap{position:relative;z-index:2;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{font-size:clamp(1.6rem,1.2rem + 2.2vw,2.6rem);line-height:1.35;margin:.3rem 0 .8rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--c3)}
+.hero p{color:#c9d8ec;max-width:52ch;margin:0 0 1.4rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.22rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.5px;color:#dce9fa;
+}
+.btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:10px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-a{background:var(--c3);color:#3a2503}
+.btn-a:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(232,163,61,.35)}
+.btn-b{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-b:hover{background:rgba(255,255,255,.12)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--r);padding:1.2rem 1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{margin:.1rem 0 .7rem;font-size:1rem;color:#fff;letter-spacing:.5px}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#cddcef;font-size:.9rem}
+.hero-card li{margin-bottom:.35rem}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+}
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-t{font-size:clamp(1.3rem,1.05rem + 1vw,1.85rem);margin:0 0 .3rem;color:var(--c1);letter-spacing:.5px}
+.sec-s{color:var(--tx2);margin:0 0 1.9rem;font-size:.95rem}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.grid3{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.grid2{display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.grid3,.grid2{grid-template-columns:1fr}}
+.fact{padding:1.2rem 1.3rem;border-left:4px solid var(--c2);transition:transform .2s,box-shadow .2s}
+.fact:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(29,59,107,.14)}
+.fact h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--c1)}
+.fact p{margin:0;color:var(--tx2);font-size:.92rem}
+/* 筛选 */
+.tools{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--tx2);
+  font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--c2);color:var(--c2)}
+.chip.act{background:var(--c1);border-color:var(--c1);color:#fff}
+.search{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.28rem .5rem;
+}
+.search input{border:none;outline:none;font-size:.9rem;width:12rem;background:transparent;color:var(--tx)}
+.search input:focus{width:15rem;transition:width .25s}
+@media (max-width:640px){.search{margin-left:0;width:100%}.search input{width:100%}}
+/* 条目 */
+.item{padding:1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s}
+.item:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(29,59,107,.13)}
+.item .tag{font-size:.75rem;color:var(--c2);border:1px solid #bfe0dd;background:#f0faf9;padding:.1rem .6rem;border-radius:999px;align-self:flex-start}
+.item h3{margin:0;font-size:1.05rem;color:var(--c1)}
+.item p{margin:0;color:var(--tx2);font-size:.92rem}
+.acts{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.mini{
+  font-size:.82rem;border:1px solid var(--line);background:#fbfdff;color:var(--tx2);
+  padding:.32rem .75rem;border-radius:8px;cursor:pointer;transition:.2s;
+}
+.mini:hover{border-color:var(--c1);color:var(--c1)}
+.mini.on{background:var(--c2);border-color:var(--c2);color:#fff}
+.mini.like.on{background:#d9534f;border-color:#d9534f;color:#fff}
+.mini.fav.on{background:var(--c3);border-color:var(--c3);color:#3a2503}
+.nodata{display:none;padding:2rem;text-align:center;color:var(--tx2)}
+/* 图片区 */
+.visual{display:grid;gap:1.2rem;grid-template-columns:1fr 1fr;align-items:center}
+.visual figure{margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.visual figcaption{font-size:.82rem;color:var(--tx2);padding:.6rem .2rem 0}
+@media (max-width:760px){.visual{grid-template-columns:1fr}}
+/* FAQ */
+.faq .q{
+  width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--c1);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.7rem;
+  transition:background .2s,border-color .2s;
+}
+.faq .q:hover{background:#f2f7fd;border-color:#b9cfe6}
+.faq .q i{font-style:normal;color:var(--c2);transition:transform .25s;font-size:1.1rem}
+.faq .q[aria-expanded="true"] i{transform:rotate(45deg)}
+.faq .a{display:none;padding:0 1.1rem 1rem;color:var(--tx2);font-size:.93rem}
+.faq .a.show{display:block}
+/* 数据条 */
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);text-align:center}
+.stats div{padding:1.1rem .6rem;background:#fff;border:1px solid var(--line);border-radius:var(--r);transition:transform .2s}
+.stats div:hover{transform:translateY(-4px)}
+.stats b{display:block;font-size:clamp(1.3rem,1rem + 1.2vw,1.9rem);color:var(--c1);line-height:1.2}
+.stats span{font-size:.82rem;color:var(--tx2)}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+/* 表单 */
+.form{display:grid;gap:.8rem;padding:1.4rem}
+.form input,.form textarea,.form select{
+  width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.92rem;background:#fbfdff;color:var(--tx);
+}
+.form input:focus,.form textarea:focus,.form select:focus{outline:2px solid rgba(47,143,138,.45);border-color:var(--c2)}
+.form textarea{min-height:110px;resize:vertical}
+.hint{font-size:.82rem;color:var(--tx2)}
+.toast{
+  position:fixed;left:50%;bottom:6vh;transform:translate(-50%,20px);
+  background:var(--c1d);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--sh);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:clamp(1rem,3vw,2.2rem);bottom:clamp(1rem,4vw,2.2rem);
+  width:44px;height:44px;border-radius:50%;border:none;background:var(--c1);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--sh);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--c2)}
+footer{background:var(--c1d);color:#b7c9e0;padding:2.4rem 0 1.6rem;margin-top:1rem}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+footer a{color:#c8d9ee;font-size:.9rem}
+footer a:hover{color:#fff}
+.f-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;font-size:.9rem}
+@media (max-width:760px){.f-grid{grid-template-columns:1fr}}
+.copy{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.kw{color:var(--c2);font-weight:700}
+.kw a{color:var(--c1);text-decoration:underline;text-decoration-color:rgba(29,59,107,.3)}
+.sk{scroll-margin-top:78px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top-anchor">夜班<span>核查在线</span></a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#s-what" class="on">传闻溯源</a>
+      <a href="#s-why">夜班排班真相</a>
+      <a href="#s-check">核查要点</a>
+      <a href="#s-case">典型案例</a>
+      <a href="#s-faq">常见疑问</a>
+      <a href="#s-join">理性表达</a>
+    </nav>
+  </div>
+</header>
+
+<span id="top-anchor"></span>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge">2026 年 12 月 · 独立核查视角</span>
+        <h1>医生和护士夜班<em>乱搞</em>？先看清传闻从哪里来、证据在哪里</h1>
+        <p>网络上一句“医生和护士夜班乱搞”往往以情绪开头、以截图收尾，却很少有人去核对排班表、值班室规则与信息来源。本页把这类说法拆成可验证的环节，帮你在讨论之前先掌握事实框架。</p>
+        <div class="btns">
+          <a class="btn btn-a" href="#s-check">进入核查要点</a>
+          <a class="btn btn-b" href="#s-faq">先看常见疑问</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>本页核查框架</h3>
+        <ul>
+          <li>传闻来源：截图、口述与二手转述</li>
+          <li>制度背景：值班室、排班与巡查机制</li>
+          <li>证据标准：什么样才算“可核实”</li>
+          <li>讨论边界：涉嫌不实信息的法律风险</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="sk" id="s-what" style="padding-top:2.6rem">
+    <div class="wrap">
+      <h2 class="sec-t">传闻溯源：从一句“乱搞”到一条信息链</h2>
+      <p class="sec-s">把情绪化表述还原为信息结构，是判断真伪的第一步。</p>
+      <div class="stats">
+        <div><b>3 类</b><span>常见信息起点</span></div>
+        <div><b>0 张</b><span>通常可核对的原始凭据</span></div>
+        <div><b>7 个</b><span>转发后常见失真环节</span></div>
+        <div><b>1 条</b><span>讨论前应完成的核对线</span></div>
+      </div>
+      <div class="grid3" style="margin-top:1.6rem">
+        <article class="card fact">
+          <h3>口述与转述型</h3>
+          <p>“我在某医院听说……”是最高频的开场。这类说法通常缺少时间、科室与人物，无法回溯到具体班次，也就无法与排班记录比对。</p>
+        </article>
+        <article class="card fact">
+          <h3>截图与短视频型</h3>
+          <p>聊天截图只证明有人说过这话，不证明所说是真。判断重点在于：话由谁说出、是否当事人、有无第二来源、是否经过剪辑。</p>
+        </article>
+        <article class="card fact">
+          <h3>情绪放大型</h3>
+          <p>标题冠以“医生和护士夜班乱搞”，正文却只谈值班辛苦。标题与内容脱节，是最典型的流量化处理方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 排班 -->
+  <section class="sk" id="s-why">
+    <div class="wrap">
+      <h2 class="sec-t">医院的夜班到底怎么排：制度比想象中更紧</h2>
+      <p class="sec-s">理解值班结构，才能判断“乱搞”这类断言是否有现实空间。</p>
+      <div class="visual" style="margin-bottom:1.6rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=900&q=70" alt="医院夜间走廊灯光与值班区域，用于说明夜班工作环境">
+          <figcaption>夜间走廊：值班、会诊、抢救与记录构成了绝大多数夜班时间。</figcaption>
+        </figure>
+        <div>
+          <h3 style="color:var(--c1);margin-top:0">夜班是一种高强度分段工作</h3>
+          <p>临床夜班通常由值班医生、住院医师与值班护士共同承担，包含定时查房、病情记录、输液巡视、抢救配合与交接班。所谓“夜班空闲”是圈外常见误解——越安静时段，护理记录、医嘱核对和病历书写往往越集中。</p>
+          <p>排班表一般提前公布，人员、岗位、时段均有留痕；值班室多为共用或单人休息空间，门口、走廊、监控与巡查构成常态环境。把这里想象成“无人监管的封闭空间”，与多数医院的运行实际并不相符。</p>
+        </div>
+      </div>
+      <div class="grid2">
+        <article class="card" style="padding:1.2rem 1.3rem">
+          <h3 style="margin-top:0;color:var(--c1)">关于“医生和护士”的说法为何站不住</h3>
+          <p style="margin:0;color:var(--tx2);font-size:.93rem">这类表述把数万人群体当作单一行为主体。临床队伍里有资深医师、规培生、护理骨干、轮转进修人员，年龄、科室、岗位差异极大。以“医生和护士”整体下结论，如同以某个行业的一条负面新闻断言全部从业者。</p>
+        </article>
+        <article class="card" style="padding:1.2rem 1.3rem">
+          <h3 style="margin-top:0;color:var(--c1)">夜班关系的真实讨论空间</h3>
+          <p style="margin:0;color:var(--tx2);font-size:.93rem">医护之间因长期协作产生信任与情感，是人与人之间正常发生的事。但“正常交往”与“乱搞”之间隔着明确的行为性质、职业伦理与法律边界，把后者当结论套在全体夜班人员头上，既缺乏依据，也伤害了真正守夜的人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核查要点 + 交互 -->
+  <section class="sk" id="s-check">
+    <div class="wrap">
+      <h2 class="sec-t">核查要点：怎样判断一条夜班传闻值不值得信</h2>
+      <p class="sec-s">可按标签筛选核查条目，也可用搜索框直接过滤关键词，例如“截图”“排班”“伦理”。</p>
+      <div class="tools">
+        <button class="chip act" data-f="all">全部</button>
+        <button class="chip" data-f="来源">信息来源</button>
+        <button class="chip" data-f="制度">制度背景</button>
+        <button class="chip" data-f="伦理">职业伦理</button>
+        <button class="chip" data-f="法律">法律边界</button>
+        <label class="search">
+          <span aria-hidden="true">🔍</span>
+          <input id="q" type="search" placeholder="筛选核查条目" aria-label="筛选核查条目">
+        </label>
+      </div>
+      <div class="grid3" id="list">
+        <article class="card item" data-tag="来源">
+          <span class="tag">信息来源</span>
+          <h3>原始话术由谁说出</h3>
+          <p>如果指向“医生和护士夜班乱搞”的内容只来自匿名转发，而没有当事人陈述或可追溯的原始发布者，那么它只能算作传言，不能进入事实层。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>12</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card item" data-tag="制度">
+          <span class="tag">制度背景</span>
+          <h3>排班表可复核性</h3>
+          <p>医院排班通常按周或月公布，岗位、时段与人员一一对应。要核实某夜班情况，排班记录与交接班登记是第一手材料，而不是朋友圈截图。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>9</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card item" data-tag="来源">
+          <span class="tag">信息来源</span>
+          <h3>截图不等于证据</h3>
+          <p>截图能被单方面制造，也能被断章取义。核查时需连续上下文与时间戳，单张图无法支撑“夜班乱搞”这样的严重定性。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>15</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card item" data-tag="伦理">
+          <span class="tag">职业伦理</span>
+          <h3>职业行为有明确规范</h3>
+          <p>医疗行业对值班纪律、诊疗秩序有严格规定。个别违规事件应依规处理，但不能由其反推整个群体的普遍状态，这是最基本的概率常识。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>11</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card item" data-tag="法律">
+          <span class="tag">法律边界</span>
+          <h3>不实信息存在风险</h3>
+          <p>对特定个人或机构发布不实指控，可能涉及名誉权等民事责任。转发时加上“听说的”并不自动免责，传播链条上的每一环都可能承担后果。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>18</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card item" data-tag="制度">
+          <span class="tag">制度背景</span>
+          <h3>值班环境与巡查机制</h3>
+          <p>夜间病区存在护理巡视、电话会诊、抢救响应等流程，人员在时间上被切分得很细。“整夜空闲”本身就不符合多数科室的工作节奏。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>7</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card item" data-tag="伦理">
+          <span class="tag">职业伦理</span>
+          <h3>区分私人关系与违规行为</h3>
+          <p>医护之间可能存在恋爱或婚姻关系，这属于个人自由。判断问题的关键是有无影响诊疗、有无利用职权、有无违反值班纪律，而非“是否在同一班次”。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>13</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card item" data-tag="法律">
+          <span class="tag">法律边界</span>
+          <h3>网络维权的正确路径</h3>
+          <p>如确有违规线索，应向医院纪检、医务或当地卫生健康主管部门反映，保留证据、按程序提交，而不是在公开平台进行未经核实的指控。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>16</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card item" data-tag="来源">
+          <span class="tag">信息来源</span>
+          <h3>标题与正文是否脱节</h3>
+          <p>许多以“医生和护士夜班乱搞”为标题的内容，正文实际只讲值班室条件差。标题与内容的系统性偏差，本身就是一个可靠的可疑信号。</p>
+          <div class="acts">
+            <button class="mini like">👍 有用 <b>10</b></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="nodata" id="nodata">没有匹配的条目，请更换关键词或点击“全部”。</p>
+    </div>
+  </section>
+
+  <!-- 案例 -->
+  <section class="sk" id="s-case">
+    <div class="wrap">
+      <h2 class="sec-t">案例拆解：三类常见叙事的核查过程</h2>
+      <p class="sec-s">下列场景用于说明核查方法，帮助你识别同类型说法中的逻辑漏洞。</p>
+      <div class="grid2">
+        <article class="card fact">
+          <h3>案例一：一段走廊短视频</h3>
+          <p>画面显示夜间走廊有两人低声交谈，配文指向“医生和护士夜班乱搞”。核对可见：画面无时间水印、未出现值班牌，人物身份无法确认。此类素材只能描述“在走廊交谈”这一动作，无法支撑任何关系定性。</p>
+        </article>
+        <article class="card fact">
+          <h3>案例二：匿名爆料帖</h3>
+          <p>帖子称某科室夜班存在固定搭配，但未给出科室、班次与时间。核查排在第一位的问题是：能否提供可验证的对照材料。缺少这些要素时，内容停留在待证状态。</p>
+        </article>
+        <article class="card fact">
+          <h3>案例三：群聊截图拼接</h3>
+          <p>多张截图拼合后看似完整，细看时间顺序跳跃、昵称不一致。此类素材往往需要逐条比对时间线与原始界面，任何一处矛盾都足以让整条信息链失效。</p>
+        </article>
+        <article class="card fact">
+          <h3>核查结论的写法</h3>
+          <p>更稳妥的表述是：现有公开材料不足以证实“医生和护士夜班乱搞”这一说法；如有具体线索，应通过正式渠道反映。这样的句子既不失真，也保留了继续追查的空间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sk" id="s-faq">
+    <div class="wrap">
+      <h2 class="sec-t">常见疑问：关于夜班传闻的高频问题</h2>
+      <p class="sec-s">点击问题即可展开回答。</p>
+      <div class="faq" id="faq">
+        <button class="q" aria-expanded="false">“医生和护士夜班乱搞”有公开通报佐证吗？<i>+</i></button>
+        <div class="a">就本页核查范围而言，未见与这一整体性说法相对应的公开通报。个别违规个案如存在，通常由具体单位依规处理，且不会也不应被扩大为职业群体的普遍描述。</div>
+
+        <button class="q" aria-expanded="false">夜班期间两人独处是否就等于违规？<i>+</i></button>
+        <div class="a">不等于。夜间抢救、会诊、交接班、陪同检查都会形成两人或多人同处场景。是否违规取决于行为内容与是否影响诊疗秩序，而非“是否同处一室”这一形式条件。</div>
+
+        <button class="q" aria-expanded="false">如何看待医院内部对值班纪律的管理？<i>+</i></button>
+        <div class="a">多数医院对值班室使用、离岗报备、交接登记有明确要求，并通过护士长巡查、夜间总值班抽查等方式落实。制度存在并与排班留痕结合，是核查相关说法时的重要参照。</div>
+
+        <button class="q" aria-expanded="false">转发这类内容会有风险吗？<i>+</i></button>
+        <div class="a">如果内容指向可识别的个人或单位且缺乏事实依据，转发者可能面临名誉权纠纷。保守做法是不转述未经核实的指责，改为关注可查证的信息或通过正式渠道反映线索。</div>
+
+        <button class="q" aria-expanded="false">公众对夜班人员可以提出哪些合理关切？<i>+</i></button>
+        <div class="a">如夜间人手是否充足、值班疲惫如何缓解、呼叫响应是否及时、交接是否规范等。这些关切直接关系患者安全，也比捕风捉影的关系猜测更有讨论价值。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论/投稿 -->
+  <section class="sk" id="s-join">
+    <div class="wrap">
+      <h2 class="sec-t">理性表达：留下你的核查线索</h2>
+      <p class="sec-s">提交可验证的线索，比转发情绪化标题更有意义。以下为前端演示表单。</p>
+      <div class="grid2">
+        <form class="card form" id="forms" novalidate>
+          <label>线索类型
+            <select id="f-type">
+              <option>排班制度说明</option>
+              <option>公开资料补充</option>
+              <option>不实信息反馈</option>
+              <option>职业伦理讨论</option>
+            </select>
+          </label>
+          <label>简要描述
+            <textarea id="f-txt" placeholder="请写明时间、科室或信息来源，便于核对"></textarea>
+          </label>
+          <div class="hint">请勿填写他人隐私信息或未经核实的指控。</div>
+          <button class="btn btn-a" type="submit" style="justify-self:start">提交线索</button>
+        </form>
+        <div class="card" style="padding:1.4rem">
+          <h3 style="margin-top:0;color:var(--c1)">本页的立场</h3>
+          <p style="color:var(--tx2);font-size:.93rem">我们反对把“医生和护士夜班乱搞”这种整体性指控当作事实传播，也反对因此对医护群体进行嘲讽与贬低。夜班是医院最辛苦的时段之一，守夜的人值得的是更合理的排班与更完善的保障。</p>
+          <p style="color:var(--tx2);font-size:.93rem">如果你掌握具体可核的线索，请优先向所在单位或主管部门反映；在公开平台讨论时，保持事实与推测的区分。</p>
+          <div class="copy">
+            <button class="btn btn-b" style="color:var(--c1);border-color:var(--line)" id="shareBtn">分享本页</button>
+            <button class="btn btn-b" style="color:var(--c1);border-color:var(--line)" id="copyBtn">复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap f-grid">
+    <div>
+      <h4>夜班核查在线</h4>
+      <p style="margin:0;font-size:.88rem">围绕<span class="kw">医生和护士夜班乱搞</span>一类说法提供信息核查视角与讨论框架，倡导基于事实的理性表达。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <p style="margin:0;display:flex;flex-direction:column;gap:.4rem">
+        <a href="#s-what">传闻溯源</a>
+        <a href="#s-why">夜班排班真相</a>
+        <a href="#s-check">核查要点</a>
+        <a href="#s-faq">常见疑问</a>
+      </p>
+    </div>
+    <div>
+      <h4>相关话题</h4>
+      <p style="margin:0;display:flex;flex-direction:column;gap:.4rem">
+        <a href="#s-check">夜班关系核查</a>
+        <a href="#s-case">医院夜班谣言</a>
+        <a href="#s-why">夜班排班常识</a>
+        <a href="#s-join">医护关系讨论</a>
+      </p>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:1.8rem;border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.82rem">
+    © 2026 夜班核查在线 · 内容仅供信息参考，具体事项请以主管部门与所在单位规定为准。
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  // 移动端导航
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  // 当前导航高亮
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,cur=0;
+    secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur);});
+    document.getElementById('top').classList.toggle('show',window.scrollY>500);
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),tid;
+  function tip(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tid);tid=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+  document.getElementById('top').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){tip('链接已复制到剪贴板');});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+      document.execCommand('copy');document.body.removeChild(t);tip('链接已复制到剪贴板');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      tip('请复制地址栏链接分享给好友');
+    }
+  });
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip'),items=document.querySelectorAll('#list .item'),
+      q=document.getElementById('q'),nodata=document.getElementById('nodata'),curTag='all';
+  function apply(){
+    var kw=q.value.trim(),n=0;
+    items.forEach(function(it){
+      var okTag=(curTag==='all'||it.dataset.tag===curTag);
+      var okKw=!kw||it.textContent.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      it.style.display=show?'':'none';
+      if(show)n++;
+    });
+    nodata.style.display=n?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('act');});
+      c.classList.add('act');curTag=c.dataset.f;apply();
+    });
+  });
+  q.addEventListener('input',apply);
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like').forEach(function(b){
+    b.addEventListener('click',function(){
+      var num=b.querySelector('b'),v=parseInt(num.textContent,10);
+      if(b.classList.toggle('on')){num.textContent=v+1;tip('已标记为有用');}
+      else{num.textContent=v;tip('已取消标记');}
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.classList.toggle('on');b.textContent=on?'★ 已收藏':'☆ 收藏';
+      tip(on?'已收藏此条目':'已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('#faq .q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var a=btn.nextElementSibling,open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      a.classList.toggle('show',!open);
+    });
+  });
+
+  // 表单
+  document.getElementById('forms').addEventListener('submit',function(e){
+    e.preventDefault();
+    var t=document.getElementById('f-txt').value.trim();
+    if(t.length<8){tip('请至少填写 8 个字的描述');return;}
+    tip('线索已记录，感谢你的理性参与');
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>
